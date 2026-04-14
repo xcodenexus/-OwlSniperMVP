@@ -1,0 +1,21 @@
+node_modules/
+dist/
+
+# Environment
+.env
+
+# SQLite database files (including WAL mode files)
+*.db
+*.db-shm
+*.db-wal
+
+# Build artifacts
+*.js.map
+
+# Claude Code local settings
+.claude/
+
+# Dev utilities & planning docs (not part of the codebase)
+read_doc.py
+build_plan_text.txt
+*.docx

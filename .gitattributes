@@ -1,0 +1,7 @@
+# Normalize line endings to LF on commit (cross-platform safe)
+* text=auto eol=lf
+
+# Binary files — no line ending conversion
+*.db        binary
+*.db-shm    binary
+*.db-wal    binary
